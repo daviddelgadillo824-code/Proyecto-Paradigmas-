@@ -78,6 +78,4 @@ Compara los registros de ambos nodos para verificar consistencia.
 
 Registra operaciones de sincronización y eventos del sistema.
 
-## Autor
 
-David Martínez Delgadillo
